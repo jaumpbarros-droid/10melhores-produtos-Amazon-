@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>10 Produtos Mais Vendidos na Amazon</title>
+  <meta name="description" content="Confira os 10 produtos mais vendidos na Amazon com descrições, preços e links de afiliado.">
+  <link rel="canonical" href="https://seusite.exemplo/10-produtos-amazon">
+  <meta property="og:title" content="10 Produtos Mais Vendidos na Amazon">
+  <meta property="og:description" content="Confira os 10 produtos mais vendidos na Amazon com descrições, preços e links de afiliado.">
+  <meta property="og:type" content="website">
+  <style>
+    :root{
+      --bg:#f4f4f4;
+      --card:#ffffff;
+      --accent:#FF9900;
+      --accent-hover:#FF6700;
+      --text:#333;
+      --muted:#666;
+      --price:#E53935;
+      --container-max:1000px;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+    }
+    header.site-header{
+      background:#333;
+      color:#fff;
+      padding:20px;
+      text-align:center;
+    }
+    .container{
+      max-width:var(--container-max);
+      margin:20px auto;
+      padding:0 16px;
+    }
+    .disclosure{
+      background:#fff8e6;
+      border-left:4px solid var(--accent);
+      padding:12px 16px;
+      margin:16px 0;
+      border-radius:6px;
+      font-size:0.95rem;
+    }
+    .products{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+    .product{
+      background:var(--card);
+      display:flex;
+      gap:20px;
+      padding:16px;
+      border-radius:8px;
+      box-shadow:0 6px 18px rgba(10,10,10,0.06);
+      align-items:center;
+    }
+    .product__media{
+      flex:0 0 150px;
+      width:150px;
+      height:150px;
+    }
+    .product__media img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:6px;
+      background:#eee;
+      display:block;
+    }
+    .product__body{flex:1; min-width:0;}
+    .product__title{font-size:1.1rem;margin:0 0 6px 0;}
+    .product__desc{margin:0;color:var(--muted);font-size:0.95rem;}
+    .product__meta{display:flex;gap:12px;align-items:center;margin-top:10px;flex-wrap:wrap;}
+    .price{color:var(--price);font-weight:700;font-size:1.05rem;}
+    .cta{
+      display:inline-block;
+      background:var(--accent);
+      color:#fff;
+      padding:10px 12px;
+      border-radius:6px;
+      text-decoration:none;
+      font-weight:600;
+    }
+    .cta:hover{background:var(--accent-hover)}
+    footer.site-footer{padding:20px;text-align:center;color:var(--muted);font-size:0.95rem}
+    @media (max-width:720px){
+      .product{flex-direction:column;align-items:stretch}
+      .product__media{width:100%;height:220px}
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "10 Produtos Mais Vendidos na Amazon",
+    "description": "Lista dos 10 produtos mais vendidos com preços e links de afiliado.",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Product",
+          "name": "Nome do Produto 1",
+          "image": "IMAGEM_DO_PRODUTO_1",
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "BRL",
+            "price": "199.99",
+            "url": "SEU_LINK_DE_AFILIADO_1"
+          }
+        }
+      }
+      /* Adicione os itens 2–10 no mesmo formato substituindo nomes, imagens, preços e URLs */
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1>10 Produtos Mais Vendidos na Amazon</h1>
+      <p>Confira os produtos mais populares na Amazon e adquira com descontos incríveis!</p>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <div class="disclosure" aria-live="polite">
+      Aviso de afiliado: este site participa do Programa de Associados Amazon. Ao comprar através dos links abaixo, podemos receber uma comissão — sem custo adicional para você.
+    </div>
+
+    <section class="products" aria-label="Lista de produtos mais vendidos">
+      <!-- Produto 1 -->
+      <article class="product" aria-labelledby="p1-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_1" alt="Nome do Produto 1 — vista frontal" loading="lazy" srcset="IMAGEM_DO_PRODUTO_1_360w.jpg 360w, IMAGEM_DO_PRODUTO_1_720w.jpg 720w" sizes="(max-width:720px) 100vw, 150px">
+        </div>
+        <div class="product__body">
+          <h2 id="p1-title" class="product__title">Nome do Produto 1</h2>
+          <p class="product__desc">Descrição breve do produto 1. Este produto oferece recursos incríveis para melhorar a sua experiência no dia a dia.</p>
+          <div class="product__meta">
+            <div class="price" aria-label="Preço">R$ 199,99</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_1" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Comprar Nome do Produto 1 na Amazon">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 2 -->
+      <article class="product" aria-labelledby="p2-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_2" alt="Nome do Produto 2 — imagem do produto" loading="lazy" srcset="IMAGEM_DO_PRODUTO_2_360w.jpg 360w, IMAGEM_DO_PRODUTO_2_720w.jpg 720w" sizes="(max-width:720px) 100vw, 150px">
+        </div>
+        <div class="product__body">
+          <h2 id="p2-title" class="product__title">Nome do Produto 2</h2>
+          <p class="product__desc">Descrição breve do produto 2. Com ótima qualidade e preço acessível, este item se tornou um dos mais vendidos.</p>
+          <div class="product__meta">
+            <div class="price" aria-label="Preço">R$ 149,90</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_2" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Comprar Nome do Produto 2 na Amazon">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 3 -->
+      <article class="product" aria-labelledby="p3-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_3" alt="Nome do Produto 3 — imagem" loading="lazy" srcset="IMAGEM_DO_PRODUTO_3_360w.jpg 360w, IMAGEM_DO_PRODUTO_3_720w.jpg 720w" sizes="(max-width:720px) 100vw, 150px">
+        </div>
+        <div class="product__body">
+          <h2 id="p3-title" class="product__title">Nome do Produto 3</h2>
+          <p class="product__desc">Descrição breve do produto 3. Ideal para quem busca qualidade e praticidade em um só produto.</p>
+          <div class="product__meta">
+            <div class="price" aria-label="Preço">R$ 249,99</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_3" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Comprar Nome do Produto 3 na Amazon">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produtos 4–10: copie o bloco acima e substitua os placeholders -->
+      <!-- Produto 4 -->
+      <article class="product" aria-labelledby="p4-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_4" alt="Nome do Produto 4 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p4-title" class="product__title">Nome do Produto 4</h2>
+          <p class="product__desc">Descrição breve do produto 4. O produto perfeito para quem deseja qualidade e inovação.</p>
+          <div class="product__meta">
+            <div class="price">R$ 349,00</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_4" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 5 -->
+      <article class="product" aria-labelledby="p5-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_5" alt="Nome do Produto 5 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p5-title" class="product__title">Nome do Produto 5</h2>
+          <p class="product__desc">Descrição breve do produto 5. Ideal para presentear ou para o seu uso pessoal.</p>
+          <div class="product__meta">
+            <div class="price">R$ 99,90</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_5" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 6 -->
+      <article class="product" aria-labelledby="p6-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_6" alt="Nome do Produto 6 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p6-title" class="product__title">Nome do Produto 6</h2>
+          <p class="product__desc">Descrição breve do produto 6.</p>
+          <div class="product__meta">
+            <div class="price">R$ 159,99</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_6" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 7 -->
+      <article class="product" aria-labelledby="p7-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_7" alt="Nome do Produto 7 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p7-title" class="product__title">Nome do Produto 7</h2>
+          <p class="product__desc">Descrição breve do produto 7.</p>
+          <div class="product__meta">
+            <div class="price">R$ 299,99</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_7" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 8 -->
+      <article class="product" aria-labelledby="p8-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_8" alt="Nome do Produto 8 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p8-title" class="product__title">Nome do Produto 8</h2>
+          <p class="product__desc">Descrição breve do produto 8.</p>
+          <div class="product__meta">
+            <div class="price">R$ 199,90</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_8" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 9 -->
+      <article class="product" aria-labelledby="p9-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_9" alt="Nome do Produto 9 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p9-title" class="product__title">Nome do Produto 9</h2>
+          <p class="product__desc">Descrição breve do produto 9.</p>
+          <div class="product__meta">
+            <div class="price">R$ 219,99</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_9" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produto 10 -->
+      <article class="product" aria-labelledby="p10-title">
+        <div class="product__media">
+          <img src="IMAGEM_DO_PRODUTO_10" alt="Nome do Produto 10 — imagem" loading="lazy">
+        </div>
+        <div class="product__body">
+          <h2 id="p10-title" class="product__title">Nome do Produto 10</h2>
+          <p class="product__desc">Descrição breve do produto 10.</p>
+          <div class="product__meta">
+            <div class="price">R$ 149,90</div>
+            <a class="cta" href="SEU_LINK_DE_AFILIADO_10" target="_blank" rel="nofollow sponsored noopener noreferrer">Compre na Amazon</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Política de privacidade | Termos do Programa de Associados</p>
+      <p>© 2025 SeuSite. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
